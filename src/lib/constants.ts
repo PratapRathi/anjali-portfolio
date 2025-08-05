@@ -4,24 +4,23 @@ import {
     creator,
     web,
     javascript,
-    typescript,
-    html,
-    css,
-    reactjs,
-    redux,
-    tailwind,
-    nodejs,
-    mongodb,
     git,
-    figma,
-    docker,
     egonZehnder,
     CES,
     itt,
     carrent,
     jobit,
     tripguide,
-    threejs,
+    java,
+    selenium,
+    appium,
+    testng,
+    katalon,
+    jmeter,
+    postman,
+    azure,
+    sql,
+    cypress
 } from "@/assets";
 
 export const navLinks = [
@@ -45,7 +44,7 @@ const services = [
         icon: web,
     },
     {
-        title: "Mobile App Tester",
+        title: "Mobile Tester",
         icon: mobile,
     },
     {
@@ -53,63 +52,59 @@ const services = [
         icon: backend,
     },
     {
-        title: "QA Automation Engineer",
+        title: "Database Tester",
         icon: creator,
     },
 ];
 
 const technologies = [
     {
-        name: "HTML 5",
-        icon: html,
-    },
-    {
-        name: "CSS 3",
-        icon: css,
-    },
-    {
         name: "JavaScript",
         icon: javascript,
     },
     {
-        name: "TypeScript",
-        icon: typescript,
+        name: "Java",
+        icon: java
     },
     {
-        name: "React JS",
-        icon: reactjs,
+        name: "Selenium",
+        icon: selenium
     },
     {
-        name: "Redux Toolkit",
-        icon: redux,
+        name: "Cypress",
+        icon: cypress
     },
     {
-        name: "Tailwind CSS",
-        icon: tailwind,
+        name: "Appium",
+        icon: appium
     },
     {
-        name: "Node JS",
-        icon: nodejs,
+        name: "TestNG",
+        icon: testng
     },
     {
-        name: "MongoDB",
-        icon: mongodb,
+        name: "Katalon",
+        icon: katalon
     },
     {
-        name: "Three JS",
-        icon: threejs,
+        name: "SQL",
+        icon: sql
+    },
+    {
+        name: "Jmeter",
+        icon: jmeter
+    },
+    {
+        name: "Postman",
+        icon: postman
+    },
+    {
+        name: "Azure",
+        icon: azure
     },
     {
         name: "git",
         icon: git,
-    },
-    {
-        name: "figma",
-        icon: figma,
-    },
-    {
-        name: "docker",
-        icon: docker,
     },
 ];
 

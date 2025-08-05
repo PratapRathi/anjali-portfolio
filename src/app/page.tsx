@@ -2,11 +2,11 @@ import About from "@/components/About";
 import StarsCanvas from "@/components/canvas/Stars";
 import Contact from "@/components/Contact";
 import Experience from "@/components/Experience";
-import Feedbacks from "@/components/Feedbacks";
 import Hero from "@/components/Hero";
 import Navbar from "@/components/Navbar";
 import Tech from "@/components/Tech";
-import Works from "@/components/Works";
+// import Feedbacks from "@/components/Feedbacks";
+// import Works from "@/components/Works";
 
 export default function Home() {
   return (
@@ -18,8 +18,8 @@ export default function Home() {
       <About />
       <Experience />
       <Tech />
-      <Works />
-      <Feedbacks />
+      {/* <Works />
+      <Feedbacks /> */}
       <div className="relative z-0">
         <Contact />
         <StarsCanvas />

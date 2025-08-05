@@ -37,10 +37,7 @@ const About = () => {
       </motion.div>
 
       <motion.p variants={fadeIn("", "spring", 0.1, 1)} className="mt-4 text-secondary text-[17px] max-w-3xl leading-[30px]">
-        I&apos;m a skilled software developer with experience in TypeScript and JavaScript, and expertise in frameworks like
-        React, Node.js, and Three.js. I&apos;m a quick learner and collaborate closely with clients to create efficient,
-        scalable, and user-friendly solutions that solve real-world problems. Let&apos;s work together to bring your ideas to
-        life!
+        I&apos;m a dedicated QA Automation Engineer with 5 years of hands-on experience in tools like Selenium, Cypress, Appium, and frameworks such as TestNG and Rest-Assured. Proficient in Java, JavaScript, and SQL, I build scalable, reliable test automation solutions that ensure product quality and performance. Let&apos;s collaborate to deliver robust and flawless applications together!
       </motion.p>
 
       <div className="mt-20 flex flex-wrap gap-10 items-center justify-center">

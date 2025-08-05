@@ -9,6 +9,9 @@ import * as random from "maath/random";
 const Stars = (props: ComponentProps<typeof Points>) => {
   const ref = useRef<THREE.Points>(null);
   const [sphere] = useState(() => random.inSphere(new Float32Array(5000), { radius: 1.2 }) as Float32Array);
+  if (sphere.some((v) => isNaN(v))) {
+    console.error("NaN detected in sphere positions!", sphere);
+  }
 
   useFrame((state, delta) => {
     if (ref.current) {
